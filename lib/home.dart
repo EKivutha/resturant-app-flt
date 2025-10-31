@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:yummy/components/category_card.dart';
-import 'package:yummy/components/color_button.dart';
-import 'package:yummy/components/post_card.dart';
-import 'package:yummy/components/restaurant_landscape_card.dart';
-import 'package:yummy/components/theme_button.dart';
-import 'package:yummy/constants.dart';
-import 'package:yummy/models/food_category.dart';
-import 'package:yummy/models/post.dart';
-import 'package:yummy/models/restaurant.dart';
+import 'package:resurant_app_flt/components/category_card.dart';
+import 'package:resurant_app_flt/components/color_button.dart';
+import 'package:resurant_app_flt/components/post_card.dart';
+import 'package:resurant_app_flt/components/restaurant_landscape_card.dart';
+import 'package:resurant_app_flt/components/theme_button.dart';
+import 'package:resurant_app_flt/constants.dart';
+import 'package:resurant_app_flt/models/food_category.dart';
+import 'package:resurant_app_flt/models/post.dart';
+import 'package:resurant_app_flt/models/restaurant.dart';
 
 class Home extends StatefulWidget {
   const Home({

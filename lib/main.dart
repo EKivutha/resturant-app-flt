@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
-import 'package:yummy/constants.dart';
-import 'package:yummy/home.dart';
+import 'package:resurant_app_flt/constants.dart';
+import 'package:resurant_app_flt/home.dart';
 
 void main() {
-  runApp(Yummy());
+  runApp(resurant_app_flt());
 }
 
-class Yummy extends StatefulWidget {
+class resurant_app_flt extends StatefulWidget {
   //TODO: Setup default theme
 
-  Yummy({super.key});
+  const resurant_app_flt({super.key});
 
   @override
-  State<Yummy> createState() => _YummyState();
+  State<resurant_app_flt> createState() => _resurant_app_fltState();
 }
 
-class _YummyState extends State<Yummy> {
+class _resurant_app_fltState extends State<resurant_app_flt> {
   ThemeMode themeMode = ThemeMode.dark;
   ColorSelection colorSelected = ColorSelection.pink;
 
@@ -33,7 +33,7 @@ class _YummyState extends State<Yummy> {
 
   @override
   Widget build(BuildContext context) {
-    const appTitle = 'Yummy';
+    const appTitle = 'resurant_app_flt';
 
     return MaterialApp(
       title: appTitle,

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:yummy/models/post.dart';
+import 'package:resurant_app_flt/models/post.dart';
 
 class PostCard extends StatelessWidget {
   final Post post;

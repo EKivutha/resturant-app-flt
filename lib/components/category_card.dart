@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:yummy/models/food_category.dart';
+import 'package:resurant_app_flt/models/food_category.dart';
 
 class CategoryCard extends StatelessWidget {
   final FoodCategory category;
@@ -25,7 +25,7 @@ class CategoryCard extends StatelessWidget {
               Positioned(
                 left: 16.0,
                 top: 16.0,
-                child: Text("Yummy", style: textTheme.headlineLarge),
+                child: Text("resurant_app_flt", style: textTheme.headlineLarge),
               ),
               Positioned(
                 bottom: 16.0,

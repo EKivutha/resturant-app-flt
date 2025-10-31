@@ -1,6 +1,6 @@
 {
-    "name": "yummy",
-    "short_name": "yummy",
+    "name": "resurant_app_flt",
+    "short_name": "resurant_app_flt",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

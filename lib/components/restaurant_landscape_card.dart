@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:yummy/models/restaurant.dart';
+import 'package:resurant_app_flt/models/restaurant.dart';
 
 class RestaurantLandscapeCard extends StatelessWidget {
   final Restaurant restaurant;
